@@ -1,0 +1,19 @@
+resources:
+  - group: llama-index-docs
+    type: git
+    repoUrl: https://github.com/run-llama/llama_index.git
+    resources:
+      - name: evaluating
+        description: evaluations for llama-index
+        includes:
+          - "docs/docs/module_guides/evaluating/**/*.md"
+          - "llama-index-core/llama_index/core/llama_dataset/**/*.py"
+        excludes:
+          - "llama-index-core/llama_index/core/llama_dataset/legacy/**/*"
+      - name: ingest-pipeline
+        description: ingest-pipeline & transforms for llama-index
+        includes:
+          - "docs/docs/module_guides/loading/ingestion_pipeline/**/*.md"
+          - "docs/docs/examples/transforms/**/*.md"
+          - "docs/docs/examples/ingestion/**/*.ipynb"
+          - "llama-index-core/llama_index/core/ingestion/**/*.py"
