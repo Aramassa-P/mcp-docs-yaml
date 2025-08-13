@@ -17,3 +17,12 @@ resources:
           - "docs/docs/examples/transforms/**/*.md"
           - "docs/docs/examples/ingestion/**/*.ipynb"
           - "llama-index-core/llama_index/core/ingestion/**/*.py"
+      - name: node_parser
+        description: node_parser for llama-index. It used for parsing documents into nodes(chunks).
+        includes:
+          - "llama-index-core/llama_index/core/node_parser/**/*.py"
+          - "docs/docs/**/node_parsers/**/*.md"
+          - "docs/docs/examples/node_parsers/*.ipynb"
+          - "docs/docs/api_reference/packs/node_parser_semantic_chunking.md"
+          - "docs/docs/module_guides/loading/documents_and_nodes/index.md"
+          - "docs/docs/understanding/loading/loading.md"
